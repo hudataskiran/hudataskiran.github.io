@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hüda Taşkıran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="ust">
+<header>
+    <a class="logo" href="#ust">HT</a>
+    <nav>
+        <a href="#ben"><span lang="tr">Hakkımda</span> <span lang="en">About</span></a>
+        <a href="#egitim"><span lang="tr">Eğitim</span> <span lang="en">Education</span></a>
+        <a href="#deneyim"><span lang="tr">Deneyim</span> <span lang="en">Experience</span></a>
+        <a href="#beceri"><span lang="tr">Yetenekler</span> <span lang="en">Skills</span></a>
+        <a href="#proje"><span lang="tr">Projeler</span> <span lang="en">Projects</span></a>
+        <a href="#hobi"><span lang="tr">Hobiler</span> <span lang="en">Hobbies</span></a>
+        <a href="#iletisim"><span lang="tr">İletişim</span> <span lang="en">Contact</span></a>
+    </nav>
+    <div>
+        <button id="tr" onclick="dil('tr')">TR</button>
+        <button id="en" onclick="dil('en')">EN</button>
+    </div>
+</header>
+
+<main>
+    <div class="giris">
+        <div>
+            <strong><span lang="tr">Merhaba, ben</span> <span lang="en">Hello, I’m</span></strong>
+            <h1>Hüda Taşkıran</h1>
+            <p><span lang="tr">Elektrik-Elektronik Mühendisliği öğrencisiyim.<br>Bilgisayar Mühendisliğinde çift anadal yapıyorum.</span> <span lang="en">I study Electrical and Electronics Engineering<br>with a double major in Computer Engineering.</span></p>
+            <a class="buton" href="#proje"><span lang="tr">Projelerim</span> <span lang="en">My projects</span> ↓</a>
+            <button disabled><span lang="tr">CV indir (yakında)</span> <span lang="en">Download CV (soon)</span></button>
+        </div>
+    </div>
+
+    <section id="ben">
+        <h2><span lang="tr">Hakkımda</span> <span lang="en">About me</span></h2>
+        <p lang="tr">Bilecik Şeyh Edebali Üniversitesinde üçüncü sınıf öğrencisiyim. Elektronikle yazılımın bir araya geldiği projeler üzerinde çalışmayı seviyorum. Bir devrenin çizimden baskı devreye dönüşmesini görmek ve laboratuvarda ölçtüğüm değerleri hesaplarımla karşılaştırmak en keyif aldığım aşamalardan.</p>
+        <p lang="tr">Derslerin dışında öğrenci topluluklarında etkinlikler düzenliyorum. İleride donanım ve yazılımı birlikte tasarlayan bir ekipte çalışmak istiyorum.</p>
+        <p lang="en">I’m a third-year student at Bilecik Şeyh Edebali University. I enjoy projects that bring electronics and software together. Two of my favorite parts are seeing a schematic become a printed circuit board and comparing my lab measurements with my calculations.</p>
+        <p lang="en">Outside class, I organize events with student groups. I’d like to work on a team that designs hardware and software together.</p>
+    </section>
+
+    <section id="egitim">
+        <h2><span lang="tr">Eğitimim</span> <span lang="en">Education</span></h2>
+        <p><span lang="tr">Bilecik Şeyh Edebali Üniversitesi</span> <span lang="en">Bilecik Şeyh Edebali University</span></p>
+        <div class="satir">
+            <article class="mor">
+                <h3><span lang="tr">Elektrik-Elektronik Mühendisliği</span> <span lang="en">Electrical and Electronics Engineering</span></h3>
+                <span lang="tr">Lisans · 3. sınıf</span> <span lang="en">Bachelor’s degree · Year 3</span>
+            </article>
+            <article class="mavi">
+                <h3><span lang="tr">Bilgisayar Mühendisliği</span> <span lang="en">Computer Engineering</span></h3>
+                <span lang="tr">Çift Anadal (ÇAP)</span> <span lang="en">Double major</span>
+            </article>
+            <article class="sari">
+                <h3><span lang="tr">İngilizce Hazırlık</span> <span lang="en">English Preparatory Program</span></h3>
+                <span lang="tr">İngilizcemi A2’den B2’ye geliştirdim.</span> <span lang="en">I improved my English from A2 to B2.</span>
+            </article>
+        </div>
+    </section>
+
+    <section id="deneyim">
+        <h2><span lang="tr">Deneyimlerim</span> <span lang="en">Experience</span></h2>
+        <div class="satir">
+            <article class="pembe">
+                <h3>HUAWEI Student Developers (HSD) Türkiye</h3>
+                <span lang="tr">Yönetici</span> <span lang="en">Executive</span>
+            </article>
+            <article class="yesil">
+                <h3><span lang="tr">Teknoloji ve Vizyon Kulübü</span> <span lang="en">Technology and Vision Club</span></h3>
+                <span lang="tr">Başkan Yardımcısı ve Teknik Komite Başkanı</span> <span lang="en">Vice President and Technical Committee Chair</span>
+            </article>
+        </div>
+    </section>
+
+    <section id="beceri">
+        <h2><span lang="tr">Yeteneklerim</span> <span lang="en">Skills</span></h2>
+        <p><b><span lang="tr">Yazılım</span> <span lang="en">Software</span></b> · C, Python, HTML, CSS, JavaScript, Git/GitHub</p>
+        <p><b><span lang="tr">Elektronik</span> <span lang="en">Electronics</span></b> · <span lang="tr">Devre ve PCB tasarımı</span> <span lang="en">Circuit and PCB design</span>, STM32, Proteus, EasyEDA, LTspice, MATLAB</p>
+        <p><b><span lang="tr">Kişisel beceriler</span> <span lang="en">Personal skills</span></b> · <span lang="tr">Ekip çalışması, liderlik, organizasyon, koordinasyon ve problem çözme</span> <span lang="en">Teamwork, leadership, organization, coordination and problem solving</span></p>
+    </section>
+
+    <section id="proje">
+        <h2><span lang="tr">Projelerim</span> <span lang="en">My projects</span></h2>
+        <div class="projeler">
+            <article>
+                <div class="resim r1"></div>
+                <h3><span lang="tr">Üç Katlı Analog Ses Mikseri</span> <span lang="en">Three-Stage Analog Audio Mixer</span></h3>
+                <p lang="tr">Farklı kaynaklardan gelen ses sinyallerini tek çıkışta birleştirir. Potansiyometrelerle her girişin çıkıştaki ses düzeyi ayarlanabilir.</p>
+                <p lang="en">It combines several audio signals into one output. Potentiometers control how much each input contributes to the mix.</p>
+                <p lang="tr"><b>Nerelerde kullanılır?</b>Bir etkinlikte konuşmacının sesiyle arka plan müziğini dengelemek veya kayıt sırasında farklı ses kaynaklarını karıştırmak için kullanılır.</p>
+                <p lang="en"><b>Where is it used?</b>Mixers balance speech and background music at events and blend multiple sources during recording.</p>
+                <p lang="tr"><b>Prototip montajı</b>Üç katlı analog devreyi baskı devre kartına aktardım. Montaj sırasında potansiyometrelerin bacak aralıkları karta uymadığı için kablolu bağlantı üzerinde çalıştım.</p>
+                <p lang="en"><b>Prototype assembly</b>I laid out the three-stage analog circuit on a PCB. During assembly, I worked on wired connections because the potentiometer pins did not match the spacing on the board.</p>
+            </article>
+            <article>
+                <div class="resim r2"></div>
+                <h3><span lang="tr">PCB Tasarımları</span> <span lang="en">PCB Design</span></h3>
+                <p lang="tr">Baskı devre kartı (PCB), elektronik bileşenleri üzerinde taşır ve aralarındaki elektriksel bağlantıları bakır yollarla sağlar.</p>
+                <p lang="en">A printed circuit board (PCB) supports electronic components and connects them through copper traces.</p>
+                <p lang="tr"><b>Nerelerde kullanılır?</b>Sensör kartlarında, ses devrelerinde ve mikrodenetleyici tabanlı sistemlerde bileşenleri düzenli ve kalıcı biçimde bağlamak için kullanılır.</p>
+                <p lang="en"><b>Where is it used?</b>PCBs provide permanent connections in sensor modules, audio circuits and microcontroller systems.</p>
+                <p lang="tr"><b>Tasarım ve prototip üretimi</b>Devre şemalarından yola çıkarak bileşenleri yerleştirdim ve bakır yolları çizdim. Tasarımı fiziksel prototipe taşırken parça ölçülerini ve delik aralıklarını kontrol ettim.</p>
+                <p lang="en"><b>Design and prototyping</b>I turned schematics into board layouts, placed components and routed traces. While building prototypes, I checked component dimensions and hole spacing.</p>
+            </article>
+            <article>
+                <div class="resim r3"></div>
+                <h3><span lang="tr">STM32 ile Toprak Nem Sensörü</span> <span lang="en">STM32 Soil Moisture Sensor</span></h3>
+                <p lang="tr">Bu projede STM32 mikrodenetleyicisiyle sensörün çıkışını okuyarak topraktaki nem değişimini takip etmeyi amaçlıyorum.</p>
+                <p lang="en">My aim is to use an STM32 microcontroller to read the sensor output and track changes in soil moisture.</p>
+                <p lang="tr"><b>Nerelerde kullanılır?</b>Saksılarda ve seralarda sulama zamanını belirlemeye yardımcı olur. Ölçüm verileri otomatik sulama sistemlerinde de kullanılabilir.</p>
+                <p lang="en"><b>Where is it used?</b>Moisture readings help determine when to water potted plants and greenhouse crops. They can also guide automatic irrigation systems.</p>
+                <p lang="tr"><b>Proje hedefi</b>Projenin kapsamını sensör verisini okuma ve yorumlama olarak belirledim. Hedefim, kuru ve nemli topraktan alınan değerleri karşılaştırmak.</p>
+                <p lang="en"><b>Project goal</b>I focused the project on reading and interpreting sensor data. My goal is to compare readings from dry and moist soil.</p>
+            </article>
+            <article>
+                <div class="resim r4"></div>
+                <h3><span lang="tr">Pi Tipi Pasif Zayıflatıcı</span> <span lang="en">Pi-Type Passive Attenuator</span></h3>
+                <p lang="tr">Adını π harfine benzeyen direnç diziliminden alır. Harici bir güç kaynağına ihtiyaç duymadan sinyal genliğini belirli bir oranda azaltır.</p>
+                <p lang="en">Named after its π-shaped resistor network, this circuit reduces signal amplitude by a set ratio without an external power supply.</p>
+                <p lang="tr"><b>Nerelerde kullanılır?</b>Elektronik laboratuvarlarında, sinyal üretecinin çıkış seviyesini ölçüm cihazının giriş aralığına uygun hâle getirmek için kullanılır.</p>
+                <p lang="en"><b>Where is it used?</b>In electronics labs, an attenuator reduces a signal generator’s output to fit the input range of a measuring instrument.</p>
+                <p lang="tr"><b>Üretim ve laboratuvar testi</b>Direnç değerlerini hesapladım ve devreyi Proteus ile EasyEDA’da simüle ettim. Toner transferiyle PCB prototipini ürettim. Laboratuvar ölçümlerini teorik sonuçlarla karşılaştırıp raporladım.</p>
+                <p lang="en"><b>Fabrication and lab testing</b>I calculated the resistor values, simulated the circuit in Proteus and EasyEDA, and built a PCB prototype using toner transfer. I compared lab measurements with my calculations and documented the results.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="hobi">
+        <h2><span lang="tr">Hobilerim ve İlgi Alanlarım</span> <span lang="en">Hobbies and interests</span></h2>
+        <div class="satir">
+            <article class="mor">
+                <h3>⚙ <span lang="tr">Teknoloji ve Mühendislik</span> <span lang="en">Technology and Engineering</span></h3>
+                <span lang="tr">Teknolojik gelişmeleri takip etmek, yeni teknolojiler keşfetmek, elektronik devreler tasarlamak, mikrodenetleyici projeleri geliştirmek ve yapay zekâ araçlarını denemek.</span> <span lang="en">Following tech news, exploring new technologies, designing circuits, building microcontroller projects and trying AI tools.</span>
+            </article>
+            <article class="pembe">
+                <h3>♫ <span lang="tr">Sanat ve Yaratıcılık</span> <span lang="en">Arts and Creativity</span></h3>
+                <span lang="tr">Müzik dinlemek ve grafik tasarım yapmak.</span> <span lang="en">Listening to music and creating graphic designs.</span>
+            </article>
+            <article class="mavi">
+                <h3>✧ <span lang="tr">Kişisel Gelişim ve Bilim</span> <span lang="en">Personal Growth and Science</span></h3>
+                <span lang="tr">Psikolojiyle ilgilenmek, podcast dinlemek, kitap okumak, yabancı dil öğrenmek, belgesel izlemek ve bilimsel araştırmalar yapmak.</span> <span lang="en">Exploring psychology, listening to podcasts, reading, learning languages, watching documentaries and doing scientific research.</span>
+            </article>
+            <article class="yesil">
+                <h3>☀ <span lang="tr">Doğa ve Keşif</span> <span lang="en">Nature and Exploration</span></h3>
+                <span lang="tr">Doğa yürüyüşü yapmak, seyahat etmek ve yeni yerler keşfetmek.</span> <span lang="en">Hiking, traveling and discovering new places.</span>
+            </article>
+            <article class="sari">
+                <h3>♞ <span lang="tr">Zekâ ve Strateji</span> <span lang="en">Puzzles and Strategy</span></h3>
+                <span lang="tr">Satranç oynamak, sudoku çözmek, mantık oyunları oynamak, yapboz yapmak ve strateji oyunları oynamak.</span> <span lang="en">Playing chess, solving sudoku, playing logic games, doing jigsaw puzzles and playing strategy games.</span>
+            </article>
+            <article class="turuncu">
+                <h3>♡ <span lang="tr">Sosyal Yaşam ve Liderlik</span> <span lang="en">Social Life and Leadership</span></h3>
+                <span lang="tr">Üniversite kulüplerinde aktif rol almak, etkinlik düzenlemek ve arkadaşlarımla vakit geçirmek.</span> <span lang="en">Taking part in university clubs, organizing events and spending time with friends.</span>
+            </article>
+        </div>
+    </section>
+
+    <section id="iletisim" class="satir">
+        <div>
+            <h2><span lang="tr">İletişim</span> <span lang="en">Contact</span></h2>
+            <a href="https://www.linkedin.com/in/hudataskiran/">LinkedIn ↗</a>
+        </div>
+
+    </section>
+</main>
+<footer>© 2026 Hüda Taşkıran · <a href="#ust"><span lang="tr">Yukarı</span> <span lang="en">Back to top</span> ↑</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
